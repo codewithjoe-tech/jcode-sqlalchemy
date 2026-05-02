@@ -1,6 +1,6 @@
 # jcode-sqlalchemy
 
-SQLAlchemy relationship and ForeignKey reference edges for [jcode](https://github.com/codewithjoes-tech/jcode).
+SQLAlchemy relationship and ForeignKey reference edges for [jcode](https://github.com/codewithjoe-tech/jcode).
 
 ## What it does
 
@@ -36,8 +36,8 @@ class Post(Base):
 
 ## Part of the jcode ecosystem
 
-- [jcode](https://github.com/codewithjoes-tech/jcode) — core CLI and MCP server
-- [jcode-registry](https://github.com/codewithjoes-tech/jcode-registry) — plugin registry
+- [jcode](https://github.com/codewithjoe-tech/jcode) — core CLI and MCP server
+- [jcode-registry](https://github.com/codewithjoe-tech/jcode-registry) — plugin registry
 
 ---
 
